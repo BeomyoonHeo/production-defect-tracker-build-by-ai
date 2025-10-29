@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Production Defect Tracker",
+  "description": "An application to track product production and defect quantities in a simple, Excel-like interface. Users can input total production, defective quantity, and details about the defects. The app calculates the defect rate and displays all entries in a sortable table.",
+  "requestFramePermissions": []
+}
